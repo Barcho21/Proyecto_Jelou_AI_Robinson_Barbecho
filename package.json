@@ -1,0 +1,21 @@
+{
+  "name": "Proyecto_Jelou_AI_Robinson_Barbecho",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "install-browsers": "playwright install --with-deps",
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report",
+    "test:grep:login": "playwright test -g \"Login\"",
+    "test:grep:inventory": "playwright test -g \"Inventory|INV-\"",
+    "test:grep:cart": "playwright test -g \"Cart|CRT-\"",
+    "test:grep:checkout": "playwright test -g \"Checkout|CHK-\"",
+    "test:grep:design": "playwright test -g \"UI-|Design|UX-\"",
+    "test:grep:api": "playwright test -g \"API-\""
+  },
+  "devDependencies": {
+    "@playwright/test": "1.47.2"
+  }
+}
